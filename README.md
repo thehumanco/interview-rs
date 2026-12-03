@@ -2,7 +2,7 @@
 
 To start, set up your environment below, which will download the large data files you'll need while Vincent steps you through the interview questions.
 ```bash
-conda create -n mecha python=3.10
+conda create -n gsi python=3.10
 source setup.sh
 ```
 
